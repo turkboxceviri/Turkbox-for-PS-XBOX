@@ -8,6 +8,7 @@ konsolun ayarlarını veya oyun dosyalarını değiştirmeden oynamaya devam ede
 çevrilecek bir şey de yoktur — ama varsa, artık anlamadan geçmen gerekmez.
 
 - **Web sayfası:** [posmakinesi.github.io/Turkbox-for-PS-XBOX](https://turkboxceviri.github.io/turkbox/)
+- **itch.io sayfası:** (https://yarrockgames.itch.io/turkbox)
 - **İndirme:** [Releases](https://github.com/posmakinesi/Turkbox-for-PS-XBOX/releases) — Android APK
 
 ## Neden Türkbox?
